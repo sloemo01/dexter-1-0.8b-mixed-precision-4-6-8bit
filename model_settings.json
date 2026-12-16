@@ -1,0 +1,17 @@
+{
+  "name": "dexter-1-0.8b",
+  "play": {
+    "button_threshold": 0.5,
+    "cursor_deadzone": 0.0,
+    "scroll_threshold": 0.5,
+    "scroll_gain": 1.0
+  },
+  "combine": {
+    "name": "play_to_end",
+    "numbers": {}
+  },
+  "step_status": {
+    "complete_threshold": 0.9,
+    "impossible_threshold": 0.9
+  }
+}

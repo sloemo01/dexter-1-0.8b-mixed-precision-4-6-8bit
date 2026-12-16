@@ -1,0 +1,13 @@
+{
+  "name": "dexter-1-0.8b",
+  "quantization": {
+    "group_size": 64,
+    "mode": "affine",
+    "bits_by_scope": {
+      "embed_tokens": 4,
+      "language.layers.*": 6,
+      "visual.blocks.*": 8,
+      "visual.merger.*": 8
+    }
+  }
+}
